@@ -1,13 +1,17 @@
 # Guia de uso
 
-## Acesso Web
-Abra o [site do Singular](https://singular-ai-workbench.vercel.app/) e selecione Entrar. Quando disponível, crie uma conta e confirme o e-mail. O acesso privado exige aprovação do proprietário. A recuperação de senha está disponível na tela de entrada. Google e GitHub dependem da configuração do ambiente.
+## Começar
+1. [Instale](INSTALACAO.md) e abra o Singular.
+2. Responda às quatro perguntas iniciais ou use **Pular configuração**.
+3. [Ligue um modelo](PROVEDORES.md): uma chave de API sua ou um modelo no próprio computador.
+
+A [página do Singular](https://singular-ai-workbench.vercel.app/) mostra o programa e os downloads. Ela não tem área de login nesta prévia.
 
 ## Conversas e modelos
-Abra Chat, selecione um modelo disponível e envie a mensagem. Use o histórico para retomar conversas. Em Configurações ou no Nexus, confira os provedores disponíveis e cadastre uma credencial somente no formulário autorizado. Modelos locais e ferramentas do computador exigem um serviço local e vinculação explícita quando usados pela Web. Um serviço local não fica automaticamente acessível ao site.
+Abra Chat, selecione um modelo disponível e envie a mensagem. Use o histórico para retomar conversas. Em Configurações ou no Nexus, confira os provedores disponíveis e cadastre uma credencial somente no formulário autorizado. Modelos locais rodam no seu computador e não enviam a conversa para a internet.
 
 ## Ferramentas
-Use Code para propostas de código e revise alterações antes de gravar. Cowork organiza tarefas, Designer reúne recursos de criação e Orbit organiza rotinas conforme a instalação. Recursos disponíveis variam entre Web e computador. Para usar Code no computador pela Web, vincule o computador e confirme as permissões solicitadas.
+Use Code para propostas de código e revise alterações antes de gravar. Cowork organiza tarefas, Designer reúne recursos de criação e Orbit organiza rotinas conforme a instalação.
 
 ## AgentOS e UDM
 Abra AgentOS e use Conectar aparelho para verificar os dispositivos disponíveis. Se a descoberta não encontrar o aparelho, use a configuração manual. Confira a identidade antes de aceitar o pareamento. No Android, autorize apenas os recursos necessários.

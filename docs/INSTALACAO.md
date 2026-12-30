@@ -1,18 +1,56 @@
-# Instalação e recuperação
+# Instalar, atualizar e remover
 
-Consulte a página de [releases](https://github.com/sudo-apt-install-Steven/singular-distribuicao/releases). Baixe o pacote da plataforma e o arquivo SHA-256 correspondente quando a versão for publicada.
+Baixe só pela página de [versões](https://github.com/sudo-apt-install-Steven/singular-distribuicao/releases). Instalar significa aceitar a [licença](../LICENSE) e os [termos de uso](../TERMOS.md).
 
-## Linux x86_64
-O pacote Workstation reúne o Singular TSK e o AgentOS para computador. Confira a soma com `sha256sum -c NOME-DO-ARQUIVO.sha256` na pasta do download. Extraia o arquivo tar.gz em uma pasta nova e execute o instalador conforme o guia incluído. Em Manutenção, use Atualizar para uma instalação existente. Preserve um backup antes de recuperar ou restaurar uma versão.
+O Singular vem sem modelo de IA. Depois de abrir, [ligue um provedor ou um modelo local](PROVEDORES.md).
+
+## Windows
+
+Feito para Windows 10 e 11 de 64 bits; os testes foram em Windows Server 2025. Precisa do WebView2, que o Windows 11 já traz.
+
+1. Baixe `Singular-1.4.0-previa.2-windows-x64.exe` e abra.
+2. O Windows deve mostrar “O Windows protegeu o computador”, porque o pacote ainda não tem assinatura de editor. [Confira a soma](#conferir-a-soma) antes de decidir. Se ela bater, use **Mais informações › Executar assim mesmo**. Se não bater, apague o arquivo.
+3. Aceite os termos e clique em **Instalar**. Não pede administrador.
+4. Abra **Singular AI** no menu Iniciar.
+
+Atualizar: abra o instalador novo por cima. Remover: Configurações › Aplicativos. Suas conversas ficam em `%LOCALAPPDATA%\Singular AI\Data` até você apagar essa pasta.
+
+Há também o `.msi`, para quem instala por linha de comando.
+
+## macOS
+
+Testado em macOS 15. Foi montado para abrir a partir do macOS 13, mas isso ainda não foi testado. Precisa de chip Apple (M1 em diante).
+
+1. Baixe `Singular-1.4.0-previa.2-macos-apple-silicon.dmg`, abra e arraste o Singular para **Aplicativos**.
+2. Na primeira vez o macOS recusa, porque o pacote não passou pela verificação paga da Apple. [Confira a soma](#conferir-a-soma). Se ela bater, vá em **Ajustes do Sistema › Privacidade e Segurança** e use **Abrir Mesmo Assim**.
+
+Remover: apague o app. Suas conversas ficam em `~/Library/Application Support/Singular TSK/Data`.
+
+Mac com processador Intel ainda não tem pacote público: uma biblioteca de segurança não tem mais versão atual para ele.
+
+## Linux
+
+Testado em Ubuntu 26.04 de 64 bits. Precisa de Python 3.14; a janela própria usa GTK 3 e WebKitGTK 4.1.
+
+```bash
+tar xzf Singular-1.4.0-previa.2-linux-x86_64.tar.gz
+cd Singular-1.4.0-previa.2-linux-x86_64
+./instalar
+```
+
+O assistente mostra o tamanho de cada parte e não pede senha. Para atualizar, reparar, voltar versão ou remover, abra o mesmo `./instalar` e escolha **Manutenção**. Suas conversas ficam em `~/.local/share/singular-tsk/data`.
 
 ## Android
-Singular TSK e AgentOS têm APKs separados. Confira o SHA-256 e a origem. Para atualizar, instale por cima da versão existente com a mesma assinatura. Se o Android recusar, preserve seus dados e confira a assinatura antes de qualquer remoção.
 
-## Windows e macOS
-A validação nativa dos instaladores permanece pendente nesta versão candidata. Não há instalador público aprovado para essas plataformas.
+1. Baixe `SingularTSK-3.3.1.apk` ou `AgentOS-3.3.1.apk` e abra.
+2. O Android pede para autorizar a instalação por fora da loja. Autorize só para o navegador usado e desligue depois.
 
-## UDM
-O pacote Linux do gateway inclui a interface e o roteador interno. Consulte as instruções incluídas no pacote. Configure os provedores separadamente. O acesso a APIs externas pode exigir o serviço complementar indicado na documentação da versão.
+Para atualizar, instale por cima. Se o Android recusar, guarde seus dados antes de desinstalar.
 
-## Atualização e recuperação
-Guarde um backup dos dados antes de atualizar. Use a opção de manutenção da versão instalada para atualizar ou restaurar. Mantenha os serviços locais em 127.0.0.1.
+## Conferir a soma
+
+Compare o resultado com a linha do arquivo em `SHA256SUMS`.
+
+- Windows, no PowerShell: `Get-FileHash .\Singular-1.4.0-previa.2-windows-x64.exe`
+- macOS: `shasum -a 256 Singular-1.4.0-previa.2-macos-apple-silicon.dmg`
+- Linux: `sha256sum --ignore-missing -c SHA256SUMS`

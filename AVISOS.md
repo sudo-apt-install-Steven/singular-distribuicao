@@ -1,0 +1,119 @@
+# Avisos de terceiros
+
+O Singular usa os componentes abaixo, cada um com a licença do seu autor. As licenças completas dos componentes Python acompanham a pasta `vendor`.
+
+## Interface
+- @types/debug 4.1.13: MIT
+- @types/estree 1.0.11: MIT
+- @types/estree-jsx 1.0.5: MIT
+- @types/hast 3.0.5: MIT
+- @types/mdast 4.0.4: MIT
+- @types/ms 2.1.0: MIT
+- @types/react 19.3.3: MIT
+- @types/unist 2.0.11: MIT
+- @types/unist 3.0.3: MIT
+- @ungap/structured-clone 1.4.0: ISC
+- bail 2.0.2: MIT
+- ccount 2.0.1: MIT
+- character-entities 2.0.2: MIT
+- character-entities-html4 2.1.0: MIT
+- character-entities-legacy 3.0.0: MIT
+- character-reference-invalid 2.0.1: MIT
+- comma-separated-tokens 2.0.3: MIT
+- csstype 3.2.4: MIT
+- debug 4.4.3: MIT
+- decode-named-character-reference 1.3.0: MIT
+- dequal 2.0.3: MIT
+- devlop 1.1.0: MIT
+- estree-util-is-identifier-name 3.0.0: MIT
+- extend 3.0.2: MIT
+- hast-util-to-jsx-runtime 2.3.7: MIT
+- hast-util-whitespace 3.0.0: MIT
+- html-url-attributes 3.0.1: MIT
+- inline-style-parser 0.2.9: MIT
+- is-alphabetical 2.0.1: MIT
+- is-alphanumerical 2.0.1: MIT
+- is-decimal 2.0.1: MIT
+- is-hexadecimal 2.0.1: MIT
+- is-plain-obj 4.1.0: MIT
+- longest-streak 3.1.0: MIT
+- lucide-react 1.86.0: ISC
+- mdast-util-from-markdown 2.1.0: MIT
+- mdast-util-mdx-expression 2.0.1: MIT
+- mdast-util-mdx-jsx 3.2.2: MIT
+- mdast-util-mdxjs-esm 2.0.1: MIT
+- mdast-util-phrasing 4.1.0: MIT
+- mdast-util-to-hast 13.2.2: MIT
+- mdast-util-to-markdown 2.2.6: MIT
+- mdast-util-to-string 4.0.0: MIT
+- micromark 4.0.3: MIT
+- micromark-core-commonmark 2.0.4: MIT
+- micromark-factory-destination 2.0.1: MIT
+- micromark-factory-label 2.0.1: MIT
+- micromark-factory-space 2.1.0: MIT
+- micromark-factory-title 2.0.1: MIT
+- micromark-factory-whitespace 2.0.1: MIT
+- micromark-util-character 2.1.1: MIT
+- micromark-util-chunked 2.0.1: MIT
+- micromark-util-classify-character 2.0.1: MIT
+- micromark-util-combine-extensions 2.0.1: MIT
+- micromark-util-decode-numeric-character-reference 2.0.2: MIT
+- micromark-util-decode-string 2.0.1: MIT
+- micromark-util-edit-map 1.0.0: MIT
+- micromark-util-encode 2.0.1: MIT
+- micromark-util-html-tag-name 2.0.1: MIT
+- micromark-util-normalize-identifier 2.0.1: MIT
+- micromark-util-resolve-all 2.0.1: MIT
+- micromark-util-sanitize-uri 2.0.1: MIT
+- micromark-util-subtokenize 2.1.0: MIT
+- micromark-util-symbol 2.0.1: MIT
+- micromark-util-types 2.0.3: MIT
+- ms 2.1.3: MIT
+- parse-entities 4.0.2: MIT
+- property-information 7.2.0: MIT
+- react 19.3.1: MIT
+- react-dom 19.3.1: MIT
+- react-markdown 10.1.0: MIT
+- remark-parse 11.0.0: MIT
+- remark-rehype 11.1.2: MIT
+- scheduler 0.28.0: MIT
+- space-separated-tokens 2.0.2: MIT
+- stringify-entities 4.0.5: MIT
+- style-to-object 2.0.2: MIT
+- trim-lines 3.0.1: MIT
+- trough 2.2.0: MIT
+- unified 11.0.5: MIT
+- unist-util-is 6.0.1: MIT
+- unist-util-position 5.0.0: MIT
+- unist-util-stringify-position 4.0.0: MIT
+- unist-util-visit 5.2.0: MIT
+- unist-util-visit-parents 6.1.0: MIT
+- vfile 6.0.3: MIT
+- vfile-message 4.0.4: MIT
+- zwitch 2.0.4: MIT
+- DM Sans, Instrument Serif, Newsreader e JetBrains Mono: SIL Open Font License 1.1
+
+## Serviço
+- annotated-doc 0.0.7: MIT
+- annotated-types 0.8.0: MIT
+- anyio 4.16.0: MIT
+- certifi 2026.11.20: Mozilla Public License 2.0 (MPL 2.0)
+- cffi 2.1.1: MIT-0
+- click 8.5.1: BSD-3-Clause
+- cryptography 51.0.1: Apache-2.0 OR BSD-3-Clause
+- fastapi 0.162.0: MIT
+- h11 0.16.0: MIT License
+- httpcore 1.0.9: BSD-3-Clause
+- httpx 0.28.1: BSD License
+- idna 3.22: BSD-3-Clause
+- opentelemetry-api 1.46.2: Apache-2.0
+- pycparser 3.12: BSD-3-Clause
+- pydantic 2.14.4: MIT
+- pydantic_core 2.50.5: MIT
+- starlette 1.11.2: BSD-3-Clause
+- tree-sitter 0.25.2: MIT License
+- tree-sitter-javascript 0.25.0: MIT
+- tree-sitter-typescript 0.23.2: MIT License
+- typing-inspection 0.4.5: MIT
+- typing_extensions 4.16.0: PSF-2.0
+- uvicorn 0.54.0: BSD-3-Clause

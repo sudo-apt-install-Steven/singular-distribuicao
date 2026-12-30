@@ -1,0 +1,192 @@
+LICENÇA DO SINGULAR TSK
+Versão 1.0, 30 de dezembro de 2026
+
+Copyright (c) 2026 Steven (github.com/sudo-apt-install-Steven)
+Todos os direitos reservados, menos os concedidos abaixo.
+
+Em resumo (o resumo ajuda a ler, o que vale são as cláusulas):
+  - Use de graça, em casa, no estudo e no trabalho.
+  - Pode copiar, adaptar e fazer fork, sem fins comerciais.
+  - Toda cópia, réplica, adaptação ou fork mostra o crédito do autor.
+  - Vender ou oferecer como produto precisa de autorização por escrito.
+  - O nome Singular, o logotipo e o mascote não acompanham a permissão.
+
+
+1. O QUE ESTA LICENÇA COBRE
+
+"Autor" é Steven, titular da conta github.com/sudo-apt-install-Steven,
+criador do Singular TSK.
+
+"Singular" é o conjunto formado por Singular TSK, AgentOS, UDM, a linha de
+comando, os instaladores, o código, os textos, o desenho das telas, os sons, as
+fontes próprias e as imagens que o Autor publicar, em qualquer versão, inclusive
+a 1.4.0 prévia 1.
+
+"Derivado" é tudo o que nasce do Singular ou reaproveita parte relevante dele:
+fork, réplica, tradução, adaptação, extensão que incorpore partes dele, pacote
+refeito ou produto que copie o desenho das telas.
+
+Usar, copiar ou distribuir o Singular significa aceitar esta licença. Ela não
+obriga o Autor a publicar o código-fonte.
+
+
+2. O QUE VOCÊ PODE FAZER
+
+De graça, sem prazo e sem exclusividade, enquanto cumprir esta licença:
+
+  a) instalar e usar o Singular para fins pessoais, de estudo, de pesquisa e no
+     seu trabalho, dentro da sua empresa inclusive;
+  b) copiar e repassar os pacotes originais, inteiros e sem cobrar por eles;
+  c) ler, modificar e criar Derivados do material que o Autor publicar;
+  d) publicar esses Derivados sem fins comerciais, cumprindo as cláusulas 3 e 4;
+  e) mostrar o Singular em aulas, artigos, análises e vídeos, inclusive
+     monetizados, dizendo de quem ele é.
+
+O que você cria usando o Singular é seu. Esta licença não alcança as suas
+conversas, textos, imagens, códigos e projetos.
+
+
+3. CRÉDITO OBRIGATÓRIO
+
+Toda cópia, réplica, fork ou outro Derivado precisa mostrar este crédito, com o
+endereço funcionando:
+
+    Baseado no Singular TSK, criado por Steven
+    (github.com/sudo-apt-install-Steven)
+    https://github.com/sudo-apt-install-Steven/singular-distribuicao
+
+O crédito precisa aparecer, em texto legível e sem exigir busca:
+
+  a) no começo do README ou documento principal do repositório;
+  b) na tela "Sobre", de abertura ou de ajuda do programa, quando houver tela;
+  c) na página de download, na loja ou no site em que ele for oferecido.
+
+Também é obrigatório manter este arquivo, os avisos de autoria e os avisos de
+terceiros que acompanham o material. Tradução do crédito é permitida. Repassar o
+pacote original sem alteração já cumpre a letra (b).
+
+Não é permitido dar a entender que o Autor apoia, revisou ou participa do
+Derivado.
+
+
+4. FORKS E OUTROS DERIVADOS
+
+Quem publica um Derivado precisa:
+
+  a) usar outro nome, outro ícone e outro mascote;
+  b) dizer, junto do crédito, que se trata de versão modificada, por quem e
+     quando;
+  c) manter o Derivado sob esta mesma licença, sem acrescentar restrições nem
+     retirar obrigações;
+  d) não usar os endereços, as contas, as assinaturas digitais nem os canais de
+     atualização do Autor.
+
+O fork feito com o botão do GitHub, para estudar ou propor melhorias, pode manter
+o nome do repositório original enquanto não for divulgado como produto próprio.
+
+
+5. O QUE PRECISA DE AUTORIZAÇÃO POR ESCRITO
+
+  a) vender, alugar ou sublicenciar o Singular ou um Derivado;
+  b) oferecer o Singular ou um Derivado como serviço pago, com propaganda ou como
+     parte de um produto comercial;
+  c) pré-instalar em aparelhos ou incluir em pacotes vendidos.
+
+Usar o Singular para trabalhar e receber pelo seu trabalho não é uso comercial
+do Singular.
+
+Peça a autorização por uma issue no repositório indicado na cláusula 3. Silêncio
+não é autorização.
+
+
+6. O QUE NUNCA É PERMITIDO
+
+  a) retirar, esconder ou alterar o crédito e os avisos de autoria;
+  b) apresentar o Singular ou um Derivado como criação original de outra pessoa;
+  c) registrar como próprio, em qualquer país, o nome, o logotipo, o mascote, o
+     código ou o desenho das telas do Singular, ou nome e domínio que se
+     confundam com os dele;
+  d) distribuir versão com código malicioso, coleta escondida de dados ou
+     proteção de segurança retirada sem aviso claro.
+
+
+7. NOME, LOGOTIPO E MASCOTE
+
+"Singular TSK", "Singular AI", "AgentOS" na forma usada pelo projeto, o slogan
+"Sua inteligência, sem limites", a estrela de quatro pontas com olhos e os seus
+estados animados identificam o projeto do Autor. Esta licença não dá direito de
+usá-los em outro produto. Você pode citá-los para dizer, com verdade, de onde o
+material veio ou com o que ele é compatível.
+
+
+8. COMPONENTES DE OUTRAS PESSOAS
+
+O Singular inclui componentes de terceiros, listados em AVISOS.md. Cada um segue
+a licença do seu autor, que prevalece sobre esta naquilo que for dele. Nada aqui
+retira direitos que essas licenças dão a você.
+
+
+9. CONTRIBUIÇÕES
+
+Ao enviar código, texto, imagem ou sugestão para ser incorporada ao Singular,
+você declara que pode fazer isso e autoriza o Autor, de graça, sem prazo e em
+qualquer país, a usar, modificar, publicar e relicenciar a contribuição, inclusive
+comercialmente. Você continua dono do que enviou e pode pedir para ser citado.
+
+
+10. DESCUMPRIMENTO
+
+Quem descumpre esta licença perde as permissões da cláusula 2. Se for a primeira
+vez e a pessoa corrigir tudo em até 30 dias depois de avisada, as permissões
+voltam. Esse prazo não vale para as situações da cláusula 6. Quem recebeu o
+material de quem descumpriu, e cumpre a licença, mantém as próprias permissões.
+
+O Autor pode pedir a retirada do material e a reparação prevista em lei.
+
+
+11. SEM GARANTIA E LIMITE DE RESPONSABILIDADE
+
+O Singular é gratuito e oferecido no estado em que se encontra, sem promessa de
+que atende a uma finalidade específica, de que não tem defeitos ou de que ficará
+disponível.
+
+Até onde a lei permitir, o Autor não responde por lucros cessantes, perda de
+dados, custos cobrados por serviços de terceiros, respostas erradas de
+inteligência artificial nem danos indiretos ligados ao uso.
+
+Nada nesta licença exclui direito que a lei não deixa excluir, como os do Código
+de Defesa do Consumidor, nem a responsabilidade por dolo.
+
+
+12. REGRAS GERAIS
+
+Versões novas do Singular podem vir com outra licença. A que acompanha a sua cópia
+continua valendo para ela.
+
+Se uma cláusula for inválida, as outras continuam valendo. Deixar de cobrar um
+descumprimento não é aceitar o próximo.
+
+Vale a lei brasileira, em especial as Leis 9.609/1998, 9.610/1998 e 9.279/1996.
+O consumidor pode usar o foro do próprio domicílio. Nos outros casos, o foro é o
+do domicílio do Autor. O texto em português prevalece sobre qualquer tradução.
+
+
+------------------------------------------------------------------------
+ENGLISH SUMMARY (for convenience; the Portuguese text above prevails)
+
+Copyright (c) 2026 Steven (github.com/sudo-apt-install-Steven).
+All rights reserved except as granted above. This is not an open source license.
+
+You may use Singular TSK free of charge, including at work, and share the
+original packages at no cost. You may modify and publish forks of the published
+material for NON-COMMERCIAL purposes only, provided that you keep this license,
+use a different name, icon and mascot, state your changes, and visibly display:
+
+    Based on Singular TSK, created by Steven
+    (github.com/sudo-apt-install-Steven)
+    https://github.com/sudo-apt-install-Steven/singular-distribuicao
+
+in the README, in the app's About/help screen and on any download page. Selling
+it, or offering it as a paid service or as part of a commercial product, requires
+prior written permission. The Singular name, logo, slogan and mascot are not
+licensed. Provided "as is", without warranty, to the extent permitted by law.
