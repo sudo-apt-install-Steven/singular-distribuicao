@@ -4,6 +4,8 @@ Portal público de documentação e distribuição do Singular TSK, AgentOS e UD
 
 - [Guia de uso](docs/GUIA.md)
 - [Instalação e recuperação](docs/INSTALACAO.md)
+- [Provedores e modelos](docs/PROVEDORES.md)
+- [AgentOS e dispositivos](docs/DISPOSITIVOS.md)
 - [Privacidade e segurança](docs/SEGURANCA.md)
 - [Notas da versão candidata](notas/38f2e8f.md)
 - [Releases e downloads](https://github.com/sudo-apt-install-Steven/singular-distribuicao/releases)
