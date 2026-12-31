@@ -33,8 +33,8 @@ Mac com processador Intel ainda não tem pacote público: uma biblioteca de segu
 Testado em Ubuntu 26.04 de 64 bits. Precisa de Python 3.14; a janela própria usa GTK 3 e WebKitGTK 4.1.
 
 ```bash
-tar xzf Singular-1.4.0-previa.2-linux-x86_64.tar.gz
-cd Singular-1.4.0-previa.2-linux-x86_64
+tar xzf Singular-Setup-1.4.0-previa-agentos-e786ac0-linux-x86_64.tar.gz
+cd Singular-Setup
 ./instalar
 ```
 
@@ -42,7 +42,7 @@ O assistente mostra o tamanho de cada parte e não pede senha. Para atualizar, r
 
 ## Android
 
-1. Baixe `SingularTSK-3.3.1.apk` ou `AgentOS-3.3.1.apk` e abra.
+1. Baixe `SingularTSK-3.3.1.apk` ou `AgentOS-3.4.0-e786ac0.apk` e abra.
 2. O Android pede para autorizar a instalação por fora da loja. Autorize só para o navegador usado e desligue depois.
 
 Para atualizar, instale por cima. Se o Android recusar, guarde seus dados antes de desinstalar.
@@ -53,4 +53,4 @@ Compare o resultado com a linha do arquivo em `SHA256SUMS`.
 
 - Windows, no PowerShell: `Get-FileHash .\Singular-1.4.0-previa.2-windows-x64.exe`
 - macOS: `shasum -a 256 Singular-1.4.0-previa.2-macos-apple-silicon.dmg`
-- Linux: `sha256sum --ignore-missing -c SHA256SUMS`
+- Linux: `sha256sum -c NOME-DO-ARQUIVO.sha256 (na prévia 3) ou sha256sum --ignore-missing -c SHA256SUMS (na prévia 2)`

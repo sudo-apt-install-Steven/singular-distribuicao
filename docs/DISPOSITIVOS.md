@@ -13,3 +13,13 @@ Revise cada solicitação antes de autorizar. Câmera, microfone e controles de 
 
 ## Solução de problemas
 Confira se os dois aplicativos estão ativos e se o cabo transmite dados. Em conexões de rede, confira a rede e as permissões de descoberta. Evite expor portas do serviço diretamente à internet.
+
+## Player do AgentOS 3.4.0
+No Android, abra Tudo → Rádio e sons → Player integrado. Importe arquivos de
+áudio ou vídeo pelo seletor. Pesquise na biblioteca, organize a fila e salve
+playlists. O player também aceita links HTTPS de vídeo do YouTube quando a
+incorporação estiver disponível. A orientação da câmera acompanha a rotação da tela.
+A confirmação física de todas as orientações ainda está pendente.
+
+No Linux, abra Player de mídia no Dock. As playlists do player do PC duram
+a sessão. Os formatos dependem dos codecs instalados.
